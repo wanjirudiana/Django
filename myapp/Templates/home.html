@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Homepage</title>
+</head>
+<body>
+    <a href="{% url 'home' %}">Home</a>
+    <a href="{% url 'about' %}">About</a>
+    <a href="{% url 'services' %}">Services</a>
+    <a href="{% url 'products' %}">Products</a>
+    <a href="{% url 'contacts' %}">Contact Us</a>
+
+    <img src="{% static 'images/Toyota.jpg' %}" alt=" " style="width:300px; height:auto;">
+    <img src="{% static 'images/Honda.jpg' %}" alt=" " style="width:300px; height:auto;">
+    <img src="{% static 'images/Lexus.jpg' %}" alt=" " style="width:300px; height:auto;">
+
+    <h2>This is my first landing page</h2>
+    <p>Welcome to my website!</p>
+    <p>Feel free to explore and learn more about what I have to offer.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed sunt iure cum voluptatibus magni reprehenderit aliquid ex asperiores debitis! Veritatis minus impedit fugit sint, quasi voluptatem inventore nobis expedita aperiam.</p>
+</body>
+</html>
